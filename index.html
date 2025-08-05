@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro Médico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Médico</h1>
+    <form action="#" method="POST" class="form">
+      <label for="nome">Nome completo:</label>
+      <input type="text" id="nome" name="nome" required />
+      <br>
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required />
+      <br>
+      <label for="crm">CPF:</label>
+      <input type="text" id="crm" name="crm" required />
+      <br>
+      <label for="crm">RG:</label>
+      <input type="text" id="crm" name="crm" required />
+      <br>
+      <label for="especialidade">Especialidade:</label>
+      <input type="text" id="especialidade" name="especialidade" required />
+      <br>
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required />
+      <br>
+      <label for="pesquisa">Tipo de Convenio ?</label>
+      <select name="pesquisa" id="pesquisa">
+          <option value="">Selecione</option>
+          <br>
+          <option value="saoMiguel">Sao Miguel</option>
+          <br>
+          <option value="sbSaude">SB Saude</option>
+          <br>
+          <option value="uniHosp">Uni Hosp</option>
+          <br>
+          <option value="Amil">Amil</option>
+          <br>
+          <option value="SulAmérica">SulAmérica</option>
+          <br>
+      
+      
+        </select>
+      <br>
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+</body>
+</html>
+ 
